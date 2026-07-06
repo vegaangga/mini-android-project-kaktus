@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/judul"
+        android:layout_width="match_parent"
+        android:layout_height="215dp"
+        android:layout_alignParentTop="true"
+        android:text="Ensiklopedia Jenis Tumbuhan Kaktus"
+        android:textColor="@color/colorPrimaryDark"
+        android:textSize="35sp" />
+
+    <Button
+        android:id="@+id/jenis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/judul"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:text="jenis kaktus"/>
+
+    <Button
+        android:id="@+id/quiz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/jenis"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text="Quiz"/>
+
+    <Button
+        android:id="@+id/about"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/quiz"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text="about"/>
+    <Button
+        android:id="@+id/help"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/about"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text="Help"/>
+    <Button
+        android:id="@+id/exit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/help"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:text="Exit"
+        android:onClick="exit"/>
+
+    <TextView
+        android:id="@+id/fo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mahrus"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>
